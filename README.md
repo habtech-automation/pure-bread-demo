@@ -1,4 +1,3 @@
-# Pure Bread, Brisbane demo website
+# Ochismile Dental Care Demo Website
 
-Demo one page website built by Habtech for Pure Bread, Brisbane.
-Static site, open index.html. Demo preview only, not the live website.
+One page demo preview built by Habtech. Not the live website.
